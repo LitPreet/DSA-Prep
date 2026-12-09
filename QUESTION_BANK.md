@@ -16,6 +16,20 @@ Companion to [PREP_PLAN.md](PREP_PLAN.md). ★ = must do (do these first). *(Com
 
 ---
 
+## Recently reported (2025–26 write-ups): not covered elsewhere in this file
+- [ ] ★ *(Veeam SDE-2)* Tennis score calculator: input `["p1","p2",...]`, handle 0/15/30/40, deuce, advantage, win. Has hidden tests, so think through edge cases before submitting.
+- [ ] ★ *(Veeam)* `stopPropagation()` vs `stopImmediatePropagation()`, with an output question on multiple listeners
+- [ ] *(Veeam)* `useState(fn)` lazy initializer vs `useState(value)`
+- [ ] *(Veeam)* Debug: `button.click` was overwritten, so the listener doesn't fire. Why, and how do you fix it?
+- [ ] ★ *(Airtel)* Submit only after two APIs succeed: `Promise.all` vs sequential `await` vs `allSettled`
+- [ ] *(Airtel)* How do you check from one page that the app works? (network tab, console, health check, smoke/E2E tests) · How do you approach PR reviews?
+- [ ] ★ *(Razorpay)* Tabs component → then turn it into a reusable package with state in Context (compound components)
+- [ ] ★ *(Razorpay)* Searchable dropdown, with a follow-up on large datasets (virtualization, debounce)
+- [ ] *(Razorpay)* Form rendered from a JSON schema · Modal from scratch · `useIsMounted` custom hook
+- [ ] *(Sparx IT)* Axios interceptors (auth header, refresh token, global error handling) · Objects used as object keys (output question)
+
+---
+
 ## 1. Machine Coding
 
 ### Checklist for every build (this is what interviewers grade)
@@ -36,7 +50,7 @@ Companion to [PREP_PLAN.md](PREP_PLAN.md). ★ = must do (do these first). *(Com
 - [ ] ★ Modal (portal, focus trap, ESC, click outside, scroll lock)
 - [ ] Toggle switch / dark mode toggle (persist, respects `prefers-color-scheme`)
 - [ ] Progress bar (animate 0→100%)
-- [ ] Traffic light (red→green→yellow timers, configurable)
+- [ ] Traffic light (red→green→yellow timers, configurable) *(Airtel)*
 - [ ] Stopwatch (start/pause/reset/lap)
 - [ ] Countdown timer (HH:MM:SS input, pause/resume)
 - [ ] Toast notifications (stacking, auto-dismiss, types, position)
@@ -117,7 +131,7 @@ Write each **from memory** with edge cases. Say the time complexity out loud.
 - [ ] once · [ ] compose / pipe · [ ] partial application · [ ] `sum(1)(2)(3).valueOf()`
 
 ### Promise
-- [ ] ★ Custom Promise class (states, then chaining, catch, finally, async resolution)
+- [ ] ★ Custom Promise class (states, then chaining, catch, finally, async resolution) *(Microsoft)*
 - [ ] ★ Promise.all *(Paytm)* · [ ] ★ Promise.allSettled · [ ] ★ Promise.race · [ ] ★ Promise.any
 - [ ] Promise.resolve / reject · [ ] promisify (callback → promise)
 - [ ] ★ sleep / delay · [ ] ★ retry with exponential backoff · [ ] promise with timeout
@@ -135,7 +149,7 @@ Write each **from memory** with edge cases. Say the time complexity out loud.
 - [ ] ★ instanceof · [ ] ★ `new` operator · [ ] Object.is
 
 ### Data-structure utilities
-- [ ] ★ EventEmitter (on, off, once, emit) · [ ] Pub/Sub · [ ] Observable (basic)
+- [ ] ★ EventEmitter (on, off, once, emit) · [ ] Pub/Sub *(Razorpay)* · [ ] Observable (basic)
 - [ ] ★ LRU cache (Map-based) · [ ] localStorage with expiry
 - [ ] chunk · [ ] groupBy · [ ] uniqBy · [ ] intersection / difference · [ ] zip · [ ] shuffle (Fisher–Yates)
 - [ ] ★ Array → tree (parentId list to nested) · [ ] Tree → flat array
@@ -283,7 +297,7 @@ For each topic, explain it in 2 minutes **and** solve 5+ "what's the output?" qu
 - [ ] ★ useState (functional updates, stale state) · [ ] ★ useEffect (deps, cleanup, race conditions, Strict Mode double run)
 - [ ] ★ useMemo / useCallback / React.memo: when they help, when they hurt
 - [ ] ★ useRef (DOM refs, mutable values, previous value) · [ ] useLayoutEffect vs useEffect
-- [ ] ★ useReducer · [ ] useContext + performance pitfalls · [ ] useTransition / useDeferredValue
+- [ ] ★ useReducer · [ ] useContext + performance pitfalls · [ ] useTransition / useDeferredValue *(Veeam)*
 - [ ] useId · [ ] useSyncExternalStore · [ ] forwardRef / useImperativeHandle
 - [ ] ★ Custom hooks: useDebounce, useThrottle, useFetch, usePrevious, useLocalStorage, useOnClickOutside, useIntersectionObserver, useWindowSize, useInterval
 - [ ] ★ Controlled vs uncontrolled components · [ ] Lifting state up · [ ] Composition vs inheritance
@@ -369,6 +383,8 @@ For each topic, explain it in 2 minutes **and** solve 5+ "what's the output?" qu
 ---
 
 ## 9. TypeScript
+
+Full question set with answers, React + TS patterns and practice: [TYPESCRIPT.md](TYPESCRIPT.md)
 
 - [ ] ★ type vs interface · [ ] ★ Generics (constraints, defaults) · [ ] ★ Utility types: Partial, Required, Pick, Omit, Record, ReturnType, Parameters
 - [ ] ★ Union, intersection, discriminated unions, type narrowing & guards
