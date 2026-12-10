@@ -2,6 +2,7 @@ let s = "anagram",
   t = "nagarams";
 
 function isValidAnag(s, t) {
+  if(s.length !== t.length) return false
   let map = {};
 
   for (let i = 0; i < s.length; i++) {
